@@ -1,1 +1,0 @@
-# sección de prueba
